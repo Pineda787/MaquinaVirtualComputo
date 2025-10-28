@@ -1,0 +1,23 @@
+# Infraestructura Azure con Terraform
+
+## Conexión SSH
+```bash
+ssh -i ssh-key/mi-vw-azure-key.pem azureuservm@48.221.121.18
+
+--------------------------------------------------------------
+
+Comandos 
+---------------
+terraform init
+terraform apply
+
+
+ssh -i ssh-key/mi-vw-azure-key.pem azureuservm@<IP_PUBLICA>
+
+ssh -i /home/jafet/infraestructura-azure/ssh-key/mi-vw-azure-key.pem azureuservm@48.221.121.18
+
+
+tu clave privada al .gitignore para no subirla por accidente
+------------------------------------------------------
+
+echo "ssh-key/mi-vw-azure-key.pem" >> .gitignore
